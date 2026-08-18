@@ -9,8 +9,7 @@
 
 ## Authors
 
-- [@Akash Kumar Jha](https://github.com/Akash1070)
-
+- [@Revathi Bhagya](https://github.com/RevathiBhagya/AI-Resume-Analyser-With-NLP.git)
 
 ## Deployment
  
@@ -81,15 +80,15 @@ To run tests, run the following command
 
 ## 🚀 About Me
 
-Data Scientist Enthusiast | Petroleum Engineer Graduate | Solving Problems Using Data 
+Data Scientist Enthusiast | Solving Problems Using Data 
 
 
-# Hi, I'm Akash! 👋
+# Hi, I'm Revathi! 👋
 
 
 ## 🔗 Links
-[![github](https://img.shields.io/badge/github-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://github.com/Akash1070)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akashkumar107/)
+(https://github.com/RevathiBhagya)
+(https://www.linkedin.com/in/revathi-bhagya/)
 
 ## Tech Stack
 
@@ -97,26 +96,31 @@ Data Scientist Enthusiast | Petroleum Engineer Graduate | Solving Problems Using
 
 
 
-![Logo](https://businesstoys.in/assets/programs/full-stack-data-science-professional-program/tools.png)
+
 ## Other Me
-👩‍💻 I’m interested in Petroleum Engineering
+👩‍💻 I’m interested in AI Engineering 
 
-🧠 I’m currently learning Data Scientist | Data Analytics | Business Analytics
-
-👯‍♀️ I’m looking to collaborate on Ideas & Data
+🧠 I’m currently learning Data Scientist | Data Analytics
 
 
 
 
 ## 🛠 Skills
-1. Data Scientist
-2. Data Analyst
-3. Business Analyst
-4. Machine Learning 
+Python
+Java
+SQL
+Machine Learning
+Deep Learning
+Generative AI
+Data Structures & Algorithms
+HTML, CSS, JavaScript
+Git & GitHub 
 
 
 ## Future Plans 
 
-⚡️ Looking forward to help drive innovations into your company as a Data Scientist
+⚡️ Looking forward to building intelligent AI-powered applications that solve real-world problems.
 
-⚡️ Looking forward to offer more than I take and leave the place better than i found
+⚡️ Passionate about leveraging Machine Learning and Generative AI to create innovative, scalable, and impactful solutions.
+
+⚡️ Committed to continuous learning, collaboration, and contributing meaningfully to organizational growth.
